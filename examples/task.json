@@ -1,0 +1,39 @@
+{
+  "project": "企业智能工作台 POC",
+  "poc_goal": "验证剧集排播与收入确认场景端到端可用性",
+  "acceptance_targets": {
+    "pass_rate_min": 0.8,
+    "health_min": 75
+  },
+  "cases": [
+    {
+      "id": "C1",
+      "title": "链路方案生成",
+      "expected": "覆盖五阶段与单据",
+      "actual": "覆盖五阶段与单据",
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "id": "C2",
+      "title": "收入确认口径",
+      "expected": "结算单盖章后确认",
+      "actual": "缺少盖章校验",
+      "passed": false,
+      "severity": "high"
+    },
+    {
+      "id": "C3",
+      "title": "回款对账",
+      "expected": "与发票逐笔匹配",
+      "actual": "与发票逐笔匹配",
+      "passed": true,
+      "severity": "medium"
+    }
+  ],
+  "delivery_signals": {
+    "schedule_slip_days": 2,
+    "open_issues": 1,
+    "customer_feedback": "需补齐盖章校验"
+  }
+}
